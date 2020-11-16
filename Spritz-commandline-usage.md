@@ -14,8 +14,8 @@ You can test whether your server can access these addresses by running `ping htt
 
 ## Set up Spritz in a place with access to these URLs
 
-* Please perform **Spritz setup** if there is no access to one or more of these URLs on the analysis server, such as on protected-access servers for patient data.
-* Otherwise, if your analysis machine has access to these URLS, proceed to **Running Spritz**.
+* Please perform [Spritz setup](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage#spritz-setup) if there is no access to one or more of these URLs on the analysis server, such as on protected-access servers for patient data.
+* Otherwise, proceed to [Running Spritz](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage#running-spritz) if your analysis machine has access to these URLS.
 
 ## Spritz setup
 
