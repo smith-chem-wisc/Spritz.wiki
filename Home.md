@@ -1,39 +1,26 @@
 # Welcome to the Spritz wiki!
 
+# Spritz
 Software for RNA-Seq analysis on Windows, including creating sample-specific proteoform databases from genomic data
+
 [![Build status](https://ci.appveyor.com/api/projects/status/p54yrm6iixqm8jsf?svg=true)](https://ci.appveyor.com/project/acesnik/spritz)
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/c4187aae0b1f43c79e3e6379f77a408a)](https://www.codacy.com/app/acesnik/Spritz?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=smith-chem-wisc/Spritz&amp;utm_campaign=Badge_Grade)
+[![Release](https://img.shields.io/github/v/release/smith-chem-wisc/Spritz)](https://github.com/smith-chem-wisc/Spritz/releases/latest)
+[![Github All Releases](https://img.shields.io/github/downloads/smith-chem-wisc/Spritz/total.svg)](https://github.com/smith-chem-wisc/Spritz/releases/)
+[![Docker Pulls](https://img.shields.io/docker/pulls/smithlab/spritz)](https://hub.docker.com/r/smithlab/spritz/tags?page=1&ordering=last_updated)
+[![Follow us on Twitter](https://img.shields.io/twitter/follow/smith_chem_wisc?label=Twitter&style=social)](https://twitter.com/smith_chem_wisc)
 
 Spritz uses snakemake and Docker to install and run commandline tools for Next-Generation Sequencing (NGS) analysis.
 
 Spritz can be downloaded [here](https://github.com/smith-chem-wisc/Spritz/releases).
 
-![image](https://user-images.githubusercontent.com/16342951/84078314-55585280-a99e-11ea-9096-bebfcbb06bef.png)
+![image](https://user-images.githubusercontent.com/16342951/93618988-a3b5be00-f99d-11ea-8be4-063395e24ce1.png)
 
-## Running Spritz with GUI
+## Wiki contents
 
-1. Install [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
+GUI stuff
+1. [How to allocate resources to Docker using WSL2 (recommended)](https://github.com/smith-chem-wisc/Spritz/wiki/Allocating-resources-to-Docker-using-WSL2-(recommended-method))
+2. [How to allocate resources to Docker using Vmmem (alternate)](https://github.com/smith-chem-wisc/Spritz/wiki/Allocating-resources-to-Docker-using-Vmmem-(alternate-method))
 
-2. Under Docker Settings, enable C and other necessary drives and allocate sufficient resources (recommended 16GB).
-
-    ![settings](https://user-images.githubusercontent.com/42819128/70090841-8a937a80-15e0-11ea-9742-ca959a89deca.png)
-
-3. Launch Spritz.
-
-    ![howto](https://user-images.githubusercontent.com/42819128/70091146-2624eb00-15e1-11ea-9230-bfd118aa03d9.png)
-
-    Step 1: Input SRA accessions OR FASTQ files.
-
-    Step 2: Create and customize your Spritz workflow.
-    
-   ![workflow](https://user-images.githubusercontent.com/42819128/70091992-e65f0300-15e2-11ea-9e0f-7bb4262afefa.png)
-   
-    Step 3: Run Spritz!
-
-## Test it out! Try constructing the database for U2OS from the paper.
-
-1. Add SRR629563 to the SRA list.
-
-2. Create the Spritz workflow. Select "release-82" and "homo_sapiens."
-
-3. Run Spritz!
+Commandline stuff
+1. [Commandline usage](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage)
+2. [How to amend the config.yaml file for commandline usage](https://github.com/smith-chem-wisc/Spritz/wiki/Adapting-the-config.yaml-file-for-running-Spritz-on-the-commandline)
