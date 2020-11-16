@@ -15,7 +15,7 @@ You can test whether your server can access these addresses by running `ping htt
 ## Set up Spritz in a place with access to these URLs
 
 * Please perform [Spritz setup](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage#spritz-setup) if there is no access to one or more of these URLs on the analysis server, such as on protected-access servers for patient data.
-* Otherwise, proceed to [Running Spritz](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage#running-spritz), which has an integrated setup, if your analysis machine has access to these URLS.
+* Otherwise, proceed to [Running Spritz](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage#running-spritz), which has an integrated setup, if your analysis machine has access to these URLs.
 
 ## Spritz setup
 
@@ -31,7 +31,9 @@ Perform this separate setup step on a machine with access to the above URLs if t
 * If you intend to use your own FASTQs, specify them in the next section after setting up Spritz and copying it to your analysis server.
 5. Run `snakemake -j 1 data/setup.txt` to set up Spritz.
 6. Run `cd ../..` to exit the Spritz folder.
-7. Copy Spritz to the server for your analysis.
+7. Bundle and compress Spritz with `tar cvzf Spritz.tar.gz Spritz`
+7. Copy `Spritz.tar.gz` to the server for your analysis
+9. Uncompress Spritz on the analysis server with `tar xvzf Spritz.tar.gz`
 
 ## Running Spritz
 
