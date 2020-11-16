@@ -29,7 +29,7 @@ Perform this separate setup step on a machine with access to the above URLs if t
 * Please place the data you intend to use in `sra`, `fq`, `fq_se`, `sra_se`. Leave empty the ones you don't intend to use; for example, `sra: [SRR629563]` specifies to download this SRA, and `sra: []` indicates you do not intend to use paired-end SRAs.
 * Specify the organism, genome version, and gene model version.
 * If you intend to use your own FASTQs, specify them in the next section after setting up Spritz and copying it to your analysis server.
-5. Run `snakemake -j {threads} data/setup.txt` to set up Spritz with {threads} replaced with the number of threads on your machine. For example, use `snakemake -j 16 data/setup.txt` if 16 threads are available.
+5. Run `snakemake -j {threads} data/setup.txt` to set up Spritz with `{threads}` replaced with the number of threads on your machine. For example, use `snakemake -j 16 data/setup.txt` if 16 threads are available.
 6. Run `cd ../..` to exit the Spritz folder.
 7. Bundle and compress Spritz with `tar cvzf Spritz.tar.gz Spritz`
 7. Copy `Spritz.tar.gz` to the server for your analysis
