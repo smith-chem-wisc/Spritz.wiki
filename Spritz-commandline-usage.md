@@ -7,13 +7,14 @@ If you are working on a protected-access machine, please perform the [external S
 1. Install or activate `conda`, such as by installing [miniconda3](https://docs.conda.io/en/latest/miniconda.html).
 2. Install `git` with `conda install git`
 3. Clone Spritz with `git clone https://github.com/smith-chem-wisc/Spritz.git; cd Spritz/Spritz`
-4. Create a `conda` environment for spritz by running `conda env create --name spritz --file environment.yaml; conda activate spritz`.
-5. [Adapt the `config.yaml` file manually.](https://github.com/smith-chem-wisc/Spritz/wiki/Adapting-the-config.yaml-file-for-running-Spritz-on-the-commandline) Briefly:
+4. If you are using macOS, as of Feb 4, 2021, you will need to set up dotnet-sdk using Homebrew. Please [install homebrew](https://brew.sh/), and run `brew install dotnet-sdk`. You will then need to add a `#` character at the beginning of (this line)[https://github.com/smith-chem-wisc/Spritz/blob/master/Spritz/environment.yaml#L23] reading `- dotnet-sdk =[version]`. 
+5. Create a `conda` environment for spritz by running `conda env create --name spritz --file environment.yaml; conda activate spritz`.
+6. [Adapt the `config.yaml` file manually.](https://github.com/smith-chem-wisc/Spritz/wiki/Adapting-the-config.yaml-file-for-running-Spritz-on-the-commandline) Briefly:
 * Specify your analysis directory, which should have any input FASTQ files, and which will be used for saving output. If you downloaded SRAs externally in **Spritz setup**, make sure the SRA 
 * Please place the data you intend to use in `sra`, `fq`, `fq_se`, `sra_se`. Leave empty the ones you don't intend to use; for example, `sra: []` indicates you do not intend to use paired-end SRAs.
 * Please note that FASTQ filenames should be located in the specified analysis directory. Input FASTQs must have a filename with the format {prefix}_1.fastq, and the prefixes should be listed in the `fq` or `fq_se` fields, respectively. The filenames themselves should not be listed, just the prefixes.
 * Specify the organism, genome version, and gene model version.
-6. Run Spritz with `snakemake -j {threads} --resources mem_mb={memory_megabytes}`, where `{threads}` and `{memory_megabytes}` are replaced with your specifications. For example, this would be `snakemake -j 24 --resources mem_mb=100000` if using 24 threads and 100 GB of RAM.
+7. Run Spritz with `snakemake -j {threads} --resources mem_mb={memory_megabytes}`, where `{threads}` and `{memory_megabytes}` are replaced with your specifications. For example, this would be `snakemake -j 24 --resources mem_mb=100000` if using 24 threads and 100 GB of RAM.
 
 ## External Spritz setup. Use on protected-access analysis machines without access to the URLs below.
 
