@@ -39,5 +39,10 @@ You can test whether your analysis machine can access these addresses by running
 5. Run `snakemake -j {threads} data/setup.txt` to set up Spritz with `{threads}` replaced with the number of threads on your machine. For example, use `snakemake -j 16 data/setup.txt` if 16 threads are available.
 6. Run `cd ../..` to exit the Spritz folder.
 7. Bundle and compress Spritz with `tar cvzf Spritz.tar.gz Spritz`
-7. Copy `Spritz.tar.gz` to the server for your analysis
+8. Copy `Spritz.tar.gz` to the server for your analysis
 9. Uncompress Spritz on the analysis server with `tar xvzf Spritz.tar.gz`
+
+After this setup, you can follow the steps [above](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage/_edit#running-spritz), starting at step 5. Some notes:
+* You may need to run `module load conda` instead of downloading and installing miniconda. 
+* When setting up your conda environment, you may need to open `Spritz/Spritz/environment.yaml` and comment out `aspera-cli` from the conda environment by adding a `#` at the beginning of the line. This is because protected access machines may not provide access to this package, since it is used for downloads, and it is not needed at this point after performing the setup.
+* You may need to run `snakemake` using a SLURM command, such as `srun -A sens2020### -t 2-0 -c 16 snakemake -j 16 --resources mem_mb=112000`
