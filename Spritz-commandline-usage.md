@@ -7,7 +7,6 @@ If you are working on a protected-access machine, please perform the [external S
 1. Install or activate `conda`, such as by installing [miniconda3](https://docs.conda.io/en/latest/miniconda.html).
 2. Install `git` with `conda install git`
 3. Clone Spritz with `git clone https://github.com/smith-chem-wisc/Spritz.git; cd Spritz/Spritz`
-4. If you are using macOS, please install dotnet-sdk from [here](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.403-macos-x64-installer), and then comment out dotnet-sdk from the conda environment by adding a `#` character at the beginning of [this line](https://github.com/smith-chem-wisc/Spritz/blob/master/Spritz/environment.yaml#L23), which reads `- dotnet-sdk =[version]`. 
 5. Create a `conda` environment for spritz by running `conda env create --name spritzbase --file workflow/envs/spritzbase.yaml; conda activate spritzbase `.
 6. [Adapt the `config.yaml` file manually.](https://github.com/smith-chem-wisc/Spritz/wiki/Adapting-the-config.yaml-file-for-running-Spritz-on-the-commandline) Briefly:
 * Specify your analysis directory, which should have any input FASTQ files, and which will be used for saving output. If you downloaded SRAs externally in **Spritz setup**, make sure the SRA 
