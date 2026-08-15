@@ -22,5 +22,7 @@ GUI stuff
 2. [How to allocate resources to Docker using Vmmem (alternate)](https://github.com/smith-chem-wisc/Spritz/wiki/Allocating-resources-to-Docker-using-Vmmem-(alternate-method))
 
 Commandline stuff
-1. [Commandline usage](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage)
-2. [How to amend the config.yaml file for commandline usage](https://github.com/smith-chem-wisc/Spritz/wiki/Adapting-the-config.yaml-file-for-running-Spritz-on-the-commandline)
+1. [Running Spritz from the command line](https://github.com/smith-chem-wisc/Spritz/wiki/Running-Spritz-from-the-command-line) — the container route, which is what CI tests and what works on macOS and Linux as well as Windows
+2. [Running Spritz on a cluster with Apptainer](https://github.com/smith-chem-wisc/Spritz/wiki/Running-Spritz-on-a-cluster-with-Apptainer)
+3. [How to amend the config.yaml file for commandline usage](https://github.com/smith-chem-wisc/Spritz/wiki/Adapting-the-config.yaml-file-for-running-Spritz-on-the-commandline)
+4. [Older notes, and setup for machines without network access](https://github.com/smith-chem-wisc/Spritz/wiki/Spritz-commandline-usage)
